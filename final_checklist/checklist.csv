@@ -1,0 +1,7 @@
+Index,Task Name,Due Date,Task Description
+1,kdfh,2025/01/01,fahufh
+2,Dung vector de lam check list,2025/10/31,"dung function ""vector_name"".erase(""vector_name"".begin() + ""index"") de xoa task"
+3,Dynamic task list 02,2025/10/31,Dung vector de chua danh sach task
+4,Dynamic task list,2025/10/31,Dung vector de chua danh sach task
+5,SQL,2025/11/15,Nghich SQL de lam CSDL ban quan ao
+6,them undo delete,2025/11/15,dung 1 bien task de luu cai task gan nhat bi xoa
